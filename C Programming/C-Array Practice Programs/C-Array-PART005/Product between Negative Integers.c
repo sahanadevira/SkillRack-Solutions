@@ -58,11 +58,16 @@ int main()
             if(prev != -1){
                 int start = prev+1;
                 int end = i-1;
+                if(start>end){
+                    printf("0 ");
+                }
+                else{
                 while(start<=end){
                     s *= arr[start];
                     start++;
                 }
                 printf("%lld ",s);
+                }
                 s = 1;
             }
             prev=i;
