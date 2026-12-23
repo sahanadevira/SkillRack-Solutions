@@ -40,7 +40,7 @@ Solution:
 int main(){
     char s[101];
     int i, count = 0;
-    scanf("%[^\n]", s);
+    scanf("%[^\n]", s);// [^\n] reads all characters except newline character , but still s is give char datatype there 
     for(i = 0; s[i] != '\0'; i++){
         if(!isalnum(s[i])){
             count++;
