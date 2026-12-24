@@ -34,6 +34,7 @@ int main()
     for(int i = 0;i<n;i++){
         if(freq[arr[i]]%2 != 0){
             printf("%d ",arr[i]);
+            freq[arr[i]]=0;
             flag = 1;
         }
     }
