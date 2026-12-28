@@ -32,7 +32,7 @@ int main()
     int arr[n],arr2[n];
     for(int i = 0;i<n;i++){
         scanf("%d",&arr[i]);
-        arr2[i]=arr[i]%10;
+        arr2[i]=arr[i]%10; 
     }
     for(int i = 0;i<n;i++){
         printf("%d ",arr2[n-1-i]);
