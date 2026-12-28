@@ -31,3 +31,32 @@ Output:
 */
 
 Solution:
+#include <stdio.h>
+int main()
+{
+    int n,temp,count=0;
+    scanf("%d",&n);
+    temp=n;
+    while(n>0){
+        count++;
+        n=n/10;
+    }
+    int arr[count];
+    for(int i = 0;i<count;i++){
+        if(temp>0){
+            arr[i]=temp%10;
+            temp=temp/10;
+        }
+    }
+    for(int i = 0;i<count;i++){
+        if(arr[i]%2 == 0){
+            arr[i]=1;
+        }
+        else{
+            arr[i]=2;
+        }
+    }
+    for(int i = count-1;i>=0;i--){
+        printf("%d",arr[i]);
+    }
+}
