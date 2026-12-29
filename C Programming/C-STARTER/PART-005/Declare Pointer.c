@@ -33,7 +33,7 @@ void main()
 {
     int num;
     scanf("%d",&num);
-    int *ptr;
+    int *ptr;//Declares an integer pointer.
     ptr = &num;
-    printf("%d", *ptr);
+    printf("%d", *ptr);//Accesses the value stored at the address pointed to by ptr (dereferencing).
 }
